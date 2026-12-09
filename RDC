@@ -2,10 +2,7 @@ if shared.iscodea then return end
 shared.iscodea = true
 
 local Codes = {
-    "CHRISTMASPART1",
-    "HALLOWEEN2026",
-    "MINIUPDATE",
-    "DEATH"
+    "CHRISTMASPART1"
 }
 
 local HttpService = game:GetService("HttpService")
